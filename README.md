@@ -1,23 +1,19 @@
 # Ehsan Azish
 
-Native Apple engineer building privacy-focused iOS and macOS products, on-device AI systems, security tools, and developer infrastructure.
+I build and rescue native iOS and macOS apps in Swift. My work covers shipped products, difficult app issues, and on-device AI where it makes sense.
 
-I work primarily with **Swift, SwiftUI, UIKit, AppKit, Endpoint Security, StoreKit, TestFlight, and App Store delivery**. I build products through [3Nsofts](https://3nsofts.com/) and take on selected native Apple engineering, rescue, audit, and maintenance work.
+I run [3Nsofts](https://3nsofts.com/), where I build Apple apps and take on focused engineering work.
 
-## Featured work
+## Selected work
 
-- [**Nick**](https://github.com/EhsanAzish80/Nick) — open-source macOS security app with local Endpoint Security monitoring, YARA scanning, behavioral detection, Email Guard, and network filtering.
-- [**xcode-doctor**](https://github.com/EhsanAzish80/xcode-doctor) — Swift-based diagnostics for Xcode projects and common development-environment problems.
-- [**Devscope**](https://github.com/EhsanAzish80/Devscope) — repository analysis and developer tooling for understanding unfamiliar codebases.
-
-## Find my work
-
-- [Published Apple apps](https://apps.apple.com/us/developer/ehsan-azish/id1622575303)
-- [Portfolio and case studies](https://3nsofts.com/)
-- [Engineering insights](https://www.3nsofts.com/insights)
+- [Nick](https://github.com/EhsanAzish80/Nick) — a native macOS security app.
+- [Forge Suite](https://3nsofts.com/forgesuite) — my native apps for documents, spreadsheets, photos, video, and audio.
+- [MCP Swift SDK contributions](https://github.com/modelcontextprotocol/swift-sdk/pulls?q=is%3Apr+author%3AEhsanAzish80) — HTTP transport, cancellation, and conformance work.
+- [xcode-doctor](https://github.com/EhsanAzish80/xcode-doctor) — diagnostics for Xcode projects and signing issues.
+- [Devscope](https://github.com/EhsanAzish80/Devscope) — tools for understanding unfamiliar codebases.
 
 ## Work with me
 
-I am based in Antalya, Turkey and available for remote native iOS/macOS contracts, focused rescue work, audits, and ongoing App Store maintenance.
+I'm based in Antalya, Turkey and available for native Apple app development, rescue work, and architecture reviews. See my [published apps](https://apps.apple.com/us/developer/ehsan-azish/id1622575303), [case studies](https://3nsofts.com/), or [Upwork profile](https://www.upwork.com/freelancers/~01a58f0ad04405fc31).
 
 Email: [ehzish@3nsofts.com](mailto:ehzish@3nsofts.com)
