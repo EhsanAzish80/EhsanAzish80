@@ -14,7 +14,7 @@ I run [3Nsofts](https://3nsofts.com/), where I build Apple apps and take on focu
 
 ## Contributing to Swift's MCP ecosystem
 
-I contributed client validation and regression tests to the Swift SDK for MCP's 1.0 release, which also reached Tier 1. I'm proud to have played a part in this community effort, and grateful to the maintainers for acknowledging my contributions.
+My contributions to the Swift SDK for MCP span HTTP transport reliability, Keychain token storage, session isolation, configurable message limits, and protocol validation, alongside regression tests and conformance fixes. I'm proud to have helped the SDK reach 1.0 and Tier 1, and grateful to the maintainers and community for the collaboration and recognition in the release announcements.
 
 [Swift.org announcement ↗](https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0/#acknowledgments) · [MCP announcement ↗](https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1/#acknowledgments)
 
